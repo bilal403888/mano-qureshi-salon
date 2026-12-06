@@ -1,0 +1,6 @@
+{
+  "name": "Mano Qureshi Salon",
+  "description": "Women's beauty salon in Attock, Pakistan offering bridal makeup, party makeup, hairstyling, hair coloring, facials, manicure, pedicure, and hair spa services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
