@@ -27,6 +27,15 @@ export interface OpeningHour {
   isExtended?: boolean;
 }
 
+export const WHATSAPP_BASE_URL = 'https://wa.me/923105999916';
+
+export const DEFAULT_WHATSAPP_MESSAGE =
+  'Assalam-o-Alaikum Mano Qureshi Salon, I would like to book an appointment.';
+
+export function buildWhatsAppUrl(message: string = DEFAULT_WHATSAPP_MESSAGE): string {
+  return `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(message)}`;
+}
+
 export const SALON_INFO = {
   name: 'Mano Qureshi Salon',
   tagline: 'Refined Hair, Bridal Makeup & Skincare for Women in Attock',
@@ -35,7 +44,7 @@ export const SALON_INFO = {
   shortAddress: '1st Floor, Al Madina Electronic Plaza, Kamra Road, Attock',
   phone: '03105999916',
   phoneHref: 'tel:03105999916',
-  whatsappUrl: 'https://api.whatsapp.com/message/544SXN4AVQ4SF1?autoload=1&app_absent=0',
+  whatsappUrl: buildWhatsAppUrl(),
   instagramUrl: 'https://www.instagram.com/manoqureshisalon',
   instagramHandle: '@manoqureshisalon',
   mapsUrl: 'https://maps.app.goo.gl/eQmWA6jBQzrdniFA9',

@@ -8,7 +8,7 @@ import {
   MessageCircle,
   Phone,
 } from 'lucide-react';
-import { SALON_INFO, SALON_SERVICES } from '../data/salon';
+import { SALON_INFO, SALON_SERVICES, buildWhatsAppUrl } from '../data/salon';
 
 interface ContactBookingSectionProps {
   selectedService: string;
@@ -273,7 +273,7 @@ export function ContactBookingSection({
 
                 <div className="flex flex-wrap items-center gap-3">
                   <a
-                    href={SALON_INFO.whatsappUrl}
+                    href={buildWhatsAppUrl(submittedMessage)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-[#2D1F1A] px-6 py-3 text-sm font-medium text-[#FBF8F5] whitespace-nowrap transition-colors hover:bg-[#4A362E]"
